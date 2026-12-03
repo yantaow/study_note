@@ -1,6 +1,6 @@
 # Matrix multiplication: the 9/4 upper bound
 
-Diagrammatic study notes by **Yantao Wu** for readers working with tensors
+Diagrammatic study notes for readers working with tensors
 and tensor networks.
 
 Last updated: **December 3, 2026**.
@@ -28,7 +28,7 @@ degenerations, shared-leg separation and growth bounds.
 ## Scope and filenames
 
 - These are **expository study notes**, not the original research papers.
-  In particular, `character.pdf` is Yantao Wu's character-route note, not an
+  In particular, `character.pdf` is a character-route exposition, not an
   OpenAI-authored source PDF.
 - This topic folder currently contains the **upper-bound notes only**; it
   does not include the separate lower-bound notes or tensor-network survey.
