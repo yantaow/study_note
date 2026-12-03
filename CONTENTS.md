@@ -1,8 +1,5 @@
 # Contents
 
-Study notes by **Yantao Wu**. Detailed descriptions and PDF links are
-maintained within each topic folder.
-
 Last updated: **December 3, 2026**.
 
 | Topic | Contents |
